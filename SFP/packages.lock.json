@@ -78,9 +78,9 @@
       },
       "WmiLight": {
         "type": "Direct",
-        "requested": "[7.2.0, )",
-        "resolved": "7.2.0",
-        "contentHash": "bsy8DhXxdZeWtC9RazLTA2tQRrumReL86gm0ouYPJfS9dZgpmvPyhi/1VqxoouzzIuiVa6hxANG4OFq28eCG4g=="
+        "requested": "[7.4.0, )",
+        "resolved": "7.4.0",
+        "contentHash": "Rl1/lQpvWTi5ov0xkaEY6A0DKNFjHfGgy4FepY9S2Dn23Ka8eTExREzhOwUB5BtnHM2SqDIDGfUO7lzDXIKl8g=="
       },
       "Flurl": {
         "type": "Transitive",
@@ -205,9 +205,9 @@
     "net10.0/linux-x64": {
       "WmiLight": {
         "type": "Direct",
-        "requested": "[7.2.0, )",
-        "resolved": "7.2.0",
-        "contentHash": "bsy8DhXxdZeWtC9RazLTA2tQRrumReL86gm0ouYPJfS9dZgpmvPyhi/1VqxoouzzIuiVa6hxANG4OFq28eCG4g=="
+        "requested": "[7.4.0, )",
+        "resolved": "7.4.0",
+        "contentHash": "Rl1/lQpvWTi5ov0xkaEY6A0DKNFjHfGgy4FepY9S2Dn23Ka8eTExREzhOwUB5BtnHM2SqDIDGfUO7lzDXIKl8g=="
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
@@ -244,9 +244,9 @@
     "net10.0/osx-arm64": {
       "WmiLight": {
         "type": "Direct",
-        "requested": "[7.2.0, )",
-        "resolved": "7.2.0",
-        "contentHash": "bsy8DhXxdZeWtC9RazLTA2tQRrumReL86gm0ouYPJfS9dZgpmvPyhi/1VqxoouzzIuiVa6hxANG4OFq28eCG4g=="
+        "requested": "[7.4.0, )",
+        "resolved": "7.4.0",
+        "contentHash": "Rl1/lQpvWTi5ov0xkaEY6A0DKNFjHfGgy4FepY9S2Dn23Ka8eTExREzhOwUB5BtnHM2SqDIDGfUO7lzDXIKl8g=="
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
@@ -283,9 +283,9 @@
     "net10.0/osx-x64": {
       "WmiLight": {
         "type": "Direct",
-        "requested": "[7.2.0, )",
-        "resolved": "7.2.0",
-        "contentHash": "bsy8DhXxdZeWtC9RazLTA2tQRrumReL86gm0ouYPJfS9dZgpmvPyhi/1VqxoouzzIuiVa6hxANG4OFq28eCG4g=="
+        "requested": "[7.4.0, )",
+        "resolved": "7.4.0",
+        "contentHash": "Rl1/lQpvWTi5ov0xkaEY6A0DKNFjHfGgy4FepY9S2Dn23Ka8eTExREzhOwUB5BtnHM2SqDIDGfUO7lzDXIKl8g=="
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
@@ -322,9 +322,9 @@
     "net10.0/win-x64": {
       "WmiLight": {
         "type": "Direct",
-        "requested": "[7.2.0, )",
-        "resolved": "7.2.0",
-        "contentHash": "bsy8DhXxdZeWtC9RazLTA2tQRrumReL86gm0ouYPJfS9dZgpmvPyhi/1VqxoouzzIuiVa6hxANG4OFq28eCG4g=="
+        "requested": "[7.4.0, )",
+        "resolved": "7.4.0",
+        "contentHash": "Rl1/lQpvWTi5ov0xkaEY6A0DKNFjHfGgy4FepY9S2Dn23Ka8eTExREzhOwUB5BtnHM2SqDIDGfUO7lzDXIKl8g=="
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
