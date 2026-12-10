@@ -51,8 +51,17 @@ public class App : Application
 
             SetIconsState(Settings.Default.ShowTrayIcon);
 
-            Injector.SetColorScheme(ActualThemeVariant.ToString());
-            Injector.SetAccentColors(GetColorValues());
+            try
+            {
+                Injector.SetColorScheme(ActualThemeVariant?.ToString() ?? string.Empty);
+                Injector.SetAccentColors(GetColorValues());
+            }
+            catch (Exception ex)
+            {
+                Log.Logger.Error("Error setting initial color scheme and accent colors");
+                Log.Logger.Debug(ex);
+            }
+
             ActualThemeVariantChanged += (_, _) => _ = OnActualThemeVariantChangedAsync();
             if (Current?.PlatformSettings != null)
             {
