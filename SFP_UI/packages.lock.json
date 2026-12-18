@@ -101,12 +101,9 @@
       },
       "ReactiveUI.SourceGenerators": {
         "type": "Direct",
-        "requested": "[3.2.0, )",
-        "resolved": "3.2.0",
-        "contentHash": "QcGlQSP1XRngrM+zH7PaBR4P3bImCkDmi8TkeZOg/ircbqnPdlJyMuKh9AJUV+FQTTh/AvU+RqfYJZZaW7IN4g==",
-        "dependencies": {
-          "ReactiveUI.SourceGenerators.Analyzers.CodeFixes": "3.2.0"
-        }
+        "requested": "[7.1.0, )",
+        "resolved": "7.1.0",
+        "contentHash": "zcL3bjFUohBwQ2gkN7LHulHr/fRsph4lGwRlJOiiq8LIGuI6JNVNa/q8jGtgCW2mrrDvWsC6dujQjmW2J2qeUw=="
       },
       "Semver": {
         "type": "Direct",
@@ -384,11 +381,6 @@
         "dependencies": {
           "ReactiveUI.Disposables": "7.1.0"
         }
-      },
-      "ReactiveUI.SourceGenerators.Analyzers.CodeFixes": {
-        "type": "Transitive",
-        "resolved": "3.2.0",
-        "contentHash": "/Nd6sM98cYx6VZCMDIXCxUjR6+gU8hRluJcGml/4I5lRp5DIfeqYwGXWN4YFwMwr/9Lo2FtMjT9bfNHs22yVPw=="
       },
       "SharpZipLib": {
         "type": "Transitive",

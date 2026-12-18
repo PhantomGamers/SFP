@@ -11,7 +11,7 @@
     <PackageVersion Include="Flurl.Http" Version="4.0.2"/>
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0"/>
     <PackageVersion Include="PuppeteerSharp" Version="8.0.0"/>
-    <PackageVersion Include="ReactiveUI.SourceGenerators" Version="3.2.0"/>
+    <PackageVersion Include="ReactiveUI.SourceGenerators" Version="7.1.0"/>
     <PackageVersion Include="ReactiveUI.Avalonia" Version="12.1.1"/>
     <PackageVersion Include="Semver" Version="3.0.0"/>
     <PackageVersion Include="PortableJsonSettingsProvider" Version="0.2.2"/>
