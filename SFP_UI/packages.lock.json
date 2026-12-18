@@ -82,9 +82,9 @@
       },
       "NLog": {
         "type": "Direct",
-        "requested": "[6.1.4, )",
-        "resolved": "6.1.4",
-        "contentHash": "ft6Lv17uoFuHTGWiY47FEXH7VA5HMHp973zodaOZAJyFg6mHL9RdXjqdNkRJXFo5plQJR+LPt5e6aAZU8KSDog=="
+        "requested": "[6.2.2, )",
+        "resolved": "6.2.2",
+        "contentHash": "Hoxigm/d7wY/+y4y2ILF2ERSojhxgLd8ASBZQbrnm52jB5NHkF4AWW5tZzMxJ/HTOp0bLwClGOokrA31iSXuMA=="
       },
       "ReactiveUI.Avalonia": {
         "type": "Direct",
@@ -514,7 +514,7 @@
         "dependencies": {
           "FileWatcherEx": "[2.7.0, )",
           "Flurl.Http": "[4.0.2, )",
-          "NLog": "[6.1.4, )",
+          "NLog": "[6.2.2, )",
           "PortableJsonSettingsProvider": "[0.2.2, )",
           "PuppeteerSharp": "[8.0.0, )",
           "WindowsShortcutFactory": "[1.2.0, )",
